@@ -1,5 +1,5 @@
 # Reporte de Pruebas Automatizadas - API DataFlow Corp
-_ Josselyn Vega Devia_
+_Alumna: Josselyn Vega Devia_
 
 ## Situación inicial
 Una empresa de tecnología llamada DataFlow Corp ha desarrollado una nueva API REST pública para la gestión de usuarios de su sistema interno. La API permite registrar usuarios, obtener información de ellos, actualizar datos y eliminarlos. Esta API será consumida por aplicaciones móviles y sistemas internos, por lo que es fundamental garantizar su correcto funcionamiento antes del despliegue.
@@ -50,5 +50,6 @@ Durante la ejecución inicial, se descubrió que la API pública especificada en
 **Decisión Tomada:**
 
 Para poder cumplir con los objetivos del caso de estudio y validar la lógica de las pruebas, se tomó la decisión de cambiar el entorno de pruebas a `https://jsonplaceholder.typicode.com`. Esta es una API pública ampliamente utilizada para simulación que no requiere autenticación y cuyo comportamiento es estable y predecible, permitiendo así una correcta validación de todos los verbos HTTP (GET, POST, PUT, DELETE) y los códigos de estado correspondientes.
+
 
 Este hallazgo es crucial, ya que en un entorno de trabajo real, se reportaría al equipo de desarrollo para solicitar una clave de API para el entorno de QA o para corregir el acceso al mismo.
